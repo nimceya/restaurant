@@ -1,0 +1,323 @@
+  * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+    
+    body {
+      background: #fef8e8;
+      color: #333;
+    }
+     /* Header Section */
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1rem 2rem;
+      background: transparent;
+      animation: fadeIn 1s ease-in;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: transparent;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 1.4rem;
+      font-weight: 600;
+      color: green;
+      transition: transform 0.3s;
+    }
+
+    .logo:hover {
+      transform: scale(1.05);
+    }
+
+    .logo img {
+      height: 20vh;
+      transition: transform 0.5s;
+    }
+
+    .logo:hover img {
+      transform: rotate(5deg);
+    }
+
+    .navbar ul {
+      list-style: none;
+      display: flex;
+      gap: 1.2rem;
+    }
+
+    .navbar a {
+      text-decoration: none;
+      color: black;
+      font-weight: 500;
+      transition: all 0.3s;
+      position: relative;
+      padding: 5px 0;
+    }
+
+    .navbar a:hover {
+      color: green;
+    }
+
+    .navbar a::after {
+      content: '';
+      position: absolute;
+      width: 0;
+      height: 2px;
+      bottom: 0;
+      left: 0;
+      background-color: green;
+      transition: width 0.3s;
+    }
+
+    .navbar a:hover::after {
+      width: 100%;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+    }
+
+    .icon-btn {
+      background: none;
+      border: none;
+      font-size: 1.2rem;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+    .icon-btn:hover {
+      color: green;
+      transform: scale(1.2);
+    }
+
+    .login-btn {
+      background: green;
+      border: none;
+      padding: 0.6rem 1rem;
+      color: white;
+      border-radius: 4px;
+      cursor: pointer;
+      font-weight: 500;
+      transition: all 0.3s;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .login-btn:hover {
+      background: darkgreen;
+      transform: translateY(-2px);
+      box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    } 
+    .menu-container {
+      max-width: 800px;
+      margin: 2rem auto;
+      padding: 1rem;
+    }
+    
+    .menu-title {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+    
+    .menu-title h1 {
+      font-size: 2rem;
+      color: #333;
+      margin-bottom: 0.5rem;
+    }
+    
+    .menu-title p {
+      color: #777;
+    }
+    
+    .menu-category {
+      margin-bottom: 2rem;
+    }
+    
+    .menu-category h2 {
+      color: green;
+      padding-bottom: 0.5rem;
+      border-bottom: 2px dashed #eee;
+      margin-bottom: 1rem;
+    }
+    
+    .menu-item {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 1rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid #eee;
+    }
+    
+    .menu-item:last-child {
+      border-bottom: none;
+    }
+    
+    .item-name {
+      font-weight: 600;
+    }
+    
+    .item-price {
+      color: green;
+      font-weight: 700;
+    }
+    
+    .item-description {
+      color: #777;
+      font-size: 0.9rem;
+      margin-top: 0.3rem;
+    }
+     /* Footer */
+    .footer {
+      background-color: #222;
+      color: white;
+      padding: 4rem 2rem 2rem;
+    }
+
+    .footer-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 2rem;
+    }
+
+    .footer-logo {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: green;
+      margin-bottom: 1.5rem;
+    }
+
+    .footer-logo img {
+      height: 40px;
+    }
+
+    .footer-about p {
+      color: #bbb;
+      line-height: 1.6;
+      margin-bottom: 1.5rem;
+    }
+
+    .footer-links h3,
+    .footer-newsletter h3 {
+      font-size: 1.2rem;
+      margin-bottom: 1.5rem;
+      color: white;
+      position: relative;
+      padding-bottom: 0.5rem;
+    }
+
+    .footer-links h3::after,
+    .footer-newsletter h3::after {
+      content: '';
+      position: absolute;
+      width: 50px;
+      height: 2px;
+      background: green;
+      bottom: 0;
+      left: 0;
+    }
+
+    .footer-links ul {
+      list-style: none;
+    }
+
+    .footer-links li {
+      margin-bottom: 0.8rem;
+    }
+
+    .footer-links a {
+      color: #bbb;
+      text-decoration: none;
+      transition: color 0.3s;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .footer-links a:hover {
+      color: green;
+    }
+
+    .footer-links i {
+      font-size: 0.8rem;
+    }
+
+    .newsletter-form {
+      display: flex;
+      margin-bottom: 1.5rem;
+    }
+
+    .newsletter-form input {
+      flex: 1;
+      padding: 0.8rem;
+      border: none;
+      border-radius: 4px 0 0 4px;
+      font-family: inherit;
+    }
+
+    .newsletter-form button {
+      background: green;
+      color: white;
+      border: none;
+      padding: 0 1rem;
+      border-radius: 0 4px 4px 0;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .newsletter-form button:hover {
+      background: darkgreen;
+    }
+
+    .footer-social {
+      display: flex;
+      gap: 1rem;
+      margin-top: 1.5rem;
+    }
+
+    .footer-social a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      background: rgba(255, 255, 255, 0.1);
+      color: white;
+      border-radius: 50%;
+      transition: all 0.3s;
+    }
+
+    .footer-social a:hover {
+      background: green;
+      transform: translateY(-3px);
+    }
+
+    .footer-bottom {
+      text-align: center;
+      padding-top: 2rem;
+      margin-top: 2rem;
+      border-top: 1px solid #444;
+      color: #bbb;
+      font-size: 0.9rem;
+    }
+    
+    @media (max-width: 600px) {
+      .menu-container {
+        padding: 1rem;
+      }
+      
+      .menu-item {
+        flex-direction: column;
+      }
+    }

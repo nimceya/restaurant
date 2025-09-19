@@ -1,0 +1,550 @@
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Foodie</title>
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+      <link rel="stylesheet" href="style.css">
+      
+      <link rel="stylesheet" href=assetsCSS/"responsive.css"> 
+    
+  </head>
+  <body>
+      <!-- header section -->
+      <header class="header">
+          <div class="logo">
+              <img src="/assets/logo01.png" alt="Foodie logo">
+          </div>
+
+          <nav class="navbar">
+              <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="reservation.html">Reservation</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="blog.html">Blog</a></li>
+          </ul>
+          </nav>
+
+          <div class="header-action">
+          <button class="icon-btn"><i class='fas fa-search'></i></button>
+          <button class="icon-btn"><i class='fas fa-shopping-cart'></i></i></button>
+            <button class="icon-btn"><i class='fas fa-heart'></i></button>
+
+            <button class="login-btn">Log in</button>
+          </div>
+
+      </header>
+
+
+      <!-- home section  -->
+        <section class="home">
+          <h4>Welcome to</h4>
+          <h1>Foodie Restuarant <br /> and Enjoy  <span class="highlight">The Food</span></h1>
+
+
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt officia modi cupiditate in accusamus nam,
+              tempore pariatur natus rerum mollitia qui harum,
+                dolor soluta velit eveniet quidem iste, accusantium commodi.</p>
+
+                <div class="home-buttons">
+                  <button class="btn btn-reserve">Reserve a Table</button>
+                  <button class="btn btn-order">Online Order</button>
+                </div>
+
+                <div class="open-time">
+                  <i class="fa-regular fa-clock"></i> open 8:00am -11:00pm
+                </div>
+
+                <div class="mainImage">
+                  <img src="./assets/main.png" alt="">
+                </div>
+
+        </section>
+
+        <!-- menue section -->
+      <section class="menu" id="menu" >
+
+        <div class="section-title">
+        <h2>Our Menu</h2>
+        <p class="subtitle">Discover our carefully crafted dishes made with the freshest ingredients</p>
+      </div>
+        <div class="menu-container">
+          <!-- Starters -->
+          <div class="menu-category">
+            <h3>Starters</h3>
+
+            <div class="menu-item">
+              <img src="/assets/1.avif" alt="no img">
+          <div class="menu-info">
+            <h4>Bruschetta</h4>
+            <p>Toasted bread topped with tomato, garlic, and fresh basil.</p>
+          </div>
+          <span class="price">$8.99</span>
+        </div>
+
+        <div class="menu-item">
+          <img src="/assets/food1.avif" alt="shuw">
+          <div class="menu-info">
+            <h4>shuwaarma</h4>
+            <p>Fresh mozzarella, tomatoes, and basil seasoned with salt and olive oil.</p>
+          </div>
+          <span class="price">$10.99</span>
+        </div>
+      </div>
+
+      <!-- Main Courses -->
+      <div class="menu-category">
+        <h3>Main Courses</h3>
+
+        <div class="menu-item">
+          <img src="/assets/food2.jpg" alt="no">
+          <div class="menu-info">
+            <h4>skew</h4>
+            <p>Classic Italian pasta with eggs, cheese, pancetta, and black pepper.</p>
+          </div>
+          <span class="price">$16.99</span>
+        </div>
+
+        <div class="menu-item">
+          <img src="/assets/5.avif" alt="veg">
+          <div class="menu-info">
+            <h4>vegetables</h4>
+            <p>Fresh Atlantic salmon with lemon butter sauce and seasonal vegetables.</p>
+          </div>
+          <span class="price">$22.99</span>
+        </div>
+      </div>
+
+      <!-- Desserts -->
+      <div class="menu-category">
+        <h3>Desserts</h3>
+
+        <div class="menu-item">
+          <img src="/assets/2.avif" alt="Tiramisu">
+          <div class="menu-info">
+            <h4>Tiramisu</h4>
+            <p>Classic Italian dessert with layers of coffee-soaked ladyfingers and mascarpone cream.</p>
+          </div>
+          <span class="price">$8.99</span>
+        </div>
+
+        <div class="menu-item">
+          <img src="/assets/3.avif" alt="Crème Brûlée">
+          <div class="menu-info">
+            <h4>Crème Brûlée</h4>
+            <p>Rich custard topped with a layer of hardened caramelized sugar.</p>
+          </div>
+          <span class="price">$7.99</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- View Full Menu Button -->
+    <div class="menu-btn">
+      <button>View Full Menu</button>
+    </div>
+  </section>
+          
+          
+
+                
+                <!-- Reservation Section -->
+
+                <section class="reservation" id="reservation" >
+                  <div class="reservation-container">
+                    <div class="reservation-form">
+                      <div class="section-title">
+                        <h2>Make a Reservation</h2>
+                        <p>Book your table in advance to ensure the best dining experience</p>
+                      </div>
+
+                      <form >
+
+                        <div class="form-group">
+                          <label for="name"> Full Name</label>
+                          <input type="text" id="name" placeholder="Your Name" required>
+                        </div>
+
+                        <div class="form-group">
+                          <label for="email"> Email</label>
+                          <input type="email" id="email" placeholder="Your Email" required>
+                        </div>
+
+
+                        <div class="form-group">
+                          <label for="phone"> Phone number</label>
+                          <input type="tel" id="phone" placeholder="Your Phone" required>
+                        </div>
+
+
+                        <div class="form-group">
+                          <label for="date"> Date</label>
+                          <input type="date" id="date"  required>
+                        </div>
+
+
+                        <div class="form-group">
+                          <label for="time"> Time</label>
+                          <input type="time" id="time"  required>
+                        </div>
+
+
+                        <div class="form-group">
+                          <label for="guests"> Number of Guests</label>
+                          <select name="guests" id="" required>
+                            <option value="">select</option>
+                            <option value="1">1 Person</option>
+                            <option value="2">2 Peaple</option>
+                            <option value="3">3 Peaple/option>
+                            <option value="4">4 Peaple</option>
+                            <option value="5">5 Peaple</option>
+                            <option value="6">6 Peaple</option>
+                            <option value="7">7+ Peaple</option>
+                          </select>
+                        </div>
+
+
+
+                        <div class="form-group">
+                          <label for="special-requests"> Special Requests</label>
+                          <textarea  id="special-requests" rows="3"   placeholder="Any special requirements "> </textarea>
+                        </div>
+
+                        <button type="submit" class="submit-btn">Book Table</button>
+
+                      </form>
+
+                    </div>
+
+                  </div>
+                </section>
+                    
+
+
+  <!-- About Us Section -->
+          
+      
+
+
+  <section class="about">
+    <div class="about-text">
+      <h2>About Our Restaurant</h2>
+      <p>Founded in 2005, Foodie Restaurant has been serving authentic, delicious meals made from locally-sourced ingredients. Our chef brings over 20 years of culinary expertise to create memorable dining experiences.</p>
+      <p>We believe in the power of good food to bring people together. Every dish is prepared with care and attention to detail, ensuring a perfect balance of flavors in every bite.</p>
+
+      <div class="features">
+        <div>
+          <h4>Fresh Ingredients</h4>
+          <p>Locally sourced, organic produce</p>
+        </div>
+        <div>
+          <h4>Sustainable</h4>
+          <p>Eco-friendly practices</p>
+        </div>
+        <div>
+          <h4>Award Winning</h4>
+          <p>Recognized for culinary excellence</p>
+        </div>
+        <div>
+          <h4>Passionate Team</h4>
+          <p>Dedicated to your satisfaction</p>
+        </div>
+      </div>
+    </div>
+    <div class="about-img">
+      <img src="assets/4.avif" alt="Food Bowl">
+    </div>
+  </section>
+
+
+
+          
+
+  <!-- blog section -->
+
+
+  <section id="blog" class="blog">
+    <div class="container">
+      <h2 class="section-title">Our Blog</h2>
+      <p class="section-subtitle">Discover the latest news, recipes, and culinary tips from our team</p>
+
+      <div class="blog-cards">
+        <!-- Blog 1 -->
+        <div class="blog-card">
+          <img src="/assets/food1.avif" alt="Healthy Eating">
+          <div class="blog-content">
+            <span class="date">June 15, 2025</span>
+            <h3>The Art of Healthy Eating</h3>
+            <p>Discover how to balance flavor and nutrition with our chef’s tips for creating delicious yet healthy meals at home.</p>
+            <a href="#" class="read-more">Read More →</a>
+          </div>
+        </div>
+
+        <!-- Blog 2 -->
+        <div class="blog-card">
+          <img src="/assets/food2.jpg" alt="Wine Pairing">
+          <div class="blog-content">
+            <span class="date">May 28, 2025</span>
+            <h3>Wine Pairing Guide</h3>
+            <p>Learn the secrets of perfect wine pairing with our sommelier’s expert advice on matching wines with different cuisines.</p>
+            <a href="#" class="read-more">Read More →</a>
+          </div>
+        </div>
+
+        <!-- Blog 3 -->
+        <div class="blog-card">
+          <img src="/assets/food3.jpg" alt="Seasonal Ingredients">
+          <div class="blog-content">
+            <span class="date">April 10, 2025</span>
+            <h3>Seasonal Ingredients to Try</h3>
+            <p>Explore the best seasonal ingredients of summer and how we incorporate them into our special menu offerings.</p>
+            <a href="#" class="read-more">Read More →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- contact zsection -->
+
+
+
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2 class="section-title">Contact Us</h2>
+      <p class="section-subtitle">We'd love to hear from you! Reach out with any questions or feedback.</p>
+
+      <div class="contact-wrapper">
+        <!-- Left Side (Info) -->
+        <div class="contact-info">
+          <h3 class="logo"><i class="fas fa-utensils"></i> Foodie</h3>
+
+          <p><i class="fas fa-map-marker-alt"></i> 
+            <strong>Address</strong><br>
+            123 Foodie Street, Culinary District<br>
+            New York, NY 10001
+          </p>
+
+          <p><i class="fas fa-phone"></i> 
+            <strong>Phone</strong><br>
+            +1 (123) 456-7890
+          </p>
+
+          <p><i class="fas fa-envelope"></i> 
+            <strong>Email</strong><br>
+            info@foodierestaurant.com
+          </p>
+
+          <p><i class="fas fa-clock"></i> 
+            <strong>Opening Hours</strong><br>
+            Monday – Friday: 11:00 AM – 11:00 PM<br>
+            Saturday – Sunday: 10:00 AM – 12:00 AM
+          </p>
+
+          <!-- Social Icons -->
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-tripadvisor"></i></a>
+          </div>
+        </div>
+
+        <!-- Right Side (Google Map) -->
+        <div class="contact-map">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3021.875740041712!2d-73.98513018459236!3d40.74881737932792!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259af18c4e3fb%3A0xa0b1b5c9c35a5ad0!2sEmpire%20State%20Building!5e0!3m2!1sen!2sus!4v1614784065149!5m2!1sen!2sus" 
+            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- footet section -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-about">
+      <div class="footer-logo">
+        <img src="/assets/logo01.png" alt="no img">
+
+        <span>foodie</span>
+      </div>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Similique alias neque dolorum libero. Ducimus vel dolore quidem, libero repellendus iure?</p>
+    
+
+      <div class="footer-social">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+
+        <a href="#"><i class="fab fa-twitter"></i></a>
+
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-tiktok"></i></a>
+      </div>
+      </div>
+
+  <div class="footer-links">
+    <h3>Quick links</h3>
+    <ul>
+      <li><a href="#"><i class="fas fa-chevron-right"></i>Home</a></li>
+      <li><a href="#menu"><i class="fas fa-chevron-right"></i>menu</a></li>
+      <li><a href="#reservation"><i class="fas fa-chevron-right"></i> Reservation</a></li>
+      <li><a href="#about"><i class="fas fa-chevron-right"></i> About</a></li>
+      <li><a href="#blog"><i class="fas fa-chevron-right"></i> Blog</a></li>
+      <li><a href="#contact"><i class="fas fa-chevron-right"></i>Contact</a></li>
+    </ul>
+
+  </div>
+
+  <div class="footer-links">
+    <h3>Information</h3>
+    <ul>
+      <i><a href="#"><i class="fas fa-chevron-right"></i>PrivacY Policy</a></i>
+      <i><a href="#"><i class="fas fa-chevron-right"></i>Term & conditions</a></i>
+        <i><a href="#"><i class="fas fa-chevron-right"></i>Careers</a></i>
+        <i><a href="#"><i class="fas fa-chevron-right"></i>Gift Cards</a></i>
+          <i><a href="#"><i class="fas fa-chevron-right"></i>FAQ</a></i>
+          <i><a href="#"><i class="fas fa-chevron-right"></i>Sitemp</a></i>
+          
+
+    </ul>
+  </div>
+
+  <div class="footer-newsletter">
+    <h3>Newsletter</h3>
+    <p>Subscribe to our newsletter for the latest updates ,special oofers, and events.</p>
+
+
+        <form class="newsletter-form">
+          <input type="email" placeholder="Your Email">
+          <button type="submit"><i class="fas fa-paper-plan"></i></button>
+
+        </form>
+        <div class="footer-social">
+          <a href="#"><i class="fab fa-google"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          
+
+        </div>
+      </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Foodie Restaurant. All Rights Reserved. Designed with  <i  class="fas fa-heart"  style="color: green;"></i> by Foodie Tean</p>
+    </div>
+
+    
+
+
+  </footer>
+
+
+  <!-- !-- login overlay --> 
+
+
+  <div class="login-btn" id="loginOverlay">
+    
+  <div class="login-container">
+    <div class="login-header">
+      <h2>Login</h2>
+      <button class="close-login" id="closeLogin">&times;</button>
+
+    </div>
+
+    <form action="" class="login-form">
+      <div class="form-group">
+        <label for="login-email">Email</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+      </div>
+      
+      <div class="form-group">
+        <label for="login-password">Password</label>
+        <input type="password" id="login-password" placeholder="Enter your password" required>
+      </div>
+      
+      <div class="login-option">
+        <div class="remember-me">
+          <input type="checkbox" id="remember-me">
+          <label for="remember-me">Remember me</label>
+        </div>
+        <a href="#" class="forgot-password">Forget password</a>
+      </div>
+      <button type="submit" class="login-btn-form">login</button>
+
+
+      <div class="social-login">
+        <p>Or login with</p>
+      </div>
+      <div class="social-icons">
+        <div class="social-icon facebook">
+          <i class="fab fa-facebook-f"></i>
+        </div>
+
+        <div class="social-icons">
+        <div class="social-icon google">
+          <i class="fab fa-google"></i>
+        </div>
+
+        <div class="social-icons">
+        <div class="social-icon twitter">
+          <i class="fab fa-twitter"></i>
+        </div>
+      </div>
+        </div>
+        <div class="register-link">
+          Don't have an account?  <a href="#">Register here</a>
+
+        </div>
+      
+    </form>  
+
+  </div>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        
+
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+  </div>
+
+      <script src="script.js"></script>
+  </body>
+  </html>
